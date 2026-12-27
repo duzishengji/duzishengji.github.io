@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>獨自升級｜文山區景美・新店安坑國高中一對一補習教學</title>
+    <link>https://duzishengji.github.io/</link>
+    <description>台北市文山區樟新街9號1樓（景美女中步行約3分鐘），提供國高中一對一補習教學，數學與自然為主力，固定上台師資、自編講義、每小時NT$1,500不綁約。</description>
+    <language>zh-Hant</language>
+    <atom:link href="https://duzishengji.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>獨自升級｜文山區景美・新店安坑國高中一對一補習教學</title>
+      <link>https://duzishengji.github.io/</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>獨自升級官方首頁：五關過關斬將教學法、國高中個別課程、三種補習模式對照、透明計費試算與 29 題完整家長常見問題。</description>
+    </item>
+    <item>
+      <title>升學情報室｜獨自升級國高中一對一補習教學</title>
+      <link>https://duzishengji.github.io/exam-briefing.html</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/exam-briefing.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>整理文山區景美、新店安坑國高中生數理補強、國升高銜接、放學通勤時間管理與報課實務指南。</description>
+    </item>
+    <item>
+      <title>國高中數學・理化・物理化學常見失分單元圖解與補強策略</title>
+      <link>https://duzishengji.github.io/math-science-clinic.html</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/math-science-clinic.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>針對國高中數學、理化、物理、化學常見失分單元，拆解四類錯題成因與專屬自編講義補強對策。</description>
+    </item>
+    <item>
+      <title>國三升高一銜接觀察：段考難度落差與高一數理英先修節奏</title>
+      <link>https://duzishengji.github.io/high-school-bridge.html</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/high-school-bridge.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>比較國中會考到高一段考的題量、概念深度與進度變化，協助準高一提前建立讀書節奏。</description>
+    </item>
+    <item>
+      <title>景美・文山・新店安坑放學黃金 5 小時：課後通勤與校內段考實務整理</title>
+      <link>https://duzishengji.github.io/jingmei-study-map.html</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/jingmei-study-map.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>比較跨區補習與景美文山在地就近一對一上課的通勤時間與複習效率差異。</description>
+    </item>
+    <item>
+      <title>一對一補習報課實務指南：師資媒合、費用預算與請假退費重點整理</title>
+      <link>https://duzishengji.github.io/parent-qa-handbook.html</link>
+      <guid isPermaLink="true">https://duzishengji.github.io/parent-qa-handbook.html</guid>
+      <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+      <description>整理家長在比較一對一補習班時最關心的師資背景、不綁約收費、自編教材與請假轉課規則。</description>
+    </item>
+  </channel>
+</rss>
